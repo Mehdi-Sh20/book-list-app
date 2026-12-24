@@ -1,0 +1,56 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="icon" href="./icon/favicon.ico">
+  <link rel="icon" href="./icon/favicon.ico?v=1">
+  <link rel="shortcut icon" type="image/png" href="./icon/book.png"> 
+  <link rel="stylesheet" href="style.css">
+  <title>Book List - JavaScript Powered by SQL Server / Magic blue stone</title>
+</head>
+<body>
+  <div class="head">
+    <h1>THE BEST BOOKS OF 2025</h1>
+  </div>
+  <div id="container">
+    <header>
+      <div id="page-banner">
+        <h1 class="list-title">Book List <span>(Powered by SQL Server)</span></h1>
+        <form id="search-book">
+           <div class="search-wrapper">
+            <input type="text" class="search" placeholder="Search book titles..." />
+            <button type="button" class="clear-btn">✖</button>
+          </div>
+        </form>
+      </div>
+    </header>
+    <div id="book-list">
+      <h2 class="title">Add a book to the list</h2>
+      <div id="loader" class="hidden">
+        <div class="spinner"></div>
+        <p class="loading-text">Loading books...</p>
+      </div>
+      <ul></ul>
+    </div>
+    <form id="add-book">
+      <label for="ck">Hide Books:</label>
+      <input type="checkbox" class="check" id="ck"/><br/><br/>
+      <div class="wrapper-add">
+        <input type="text" class="textbox" placeholder="Enter book name..." />
+        <button class="button">ADD</button>
+      </div>
+    </form>
+  </div>
+    <footer class="footer">
+      <p>&copy; 2025 by Mehdi Sh. 
+        <a href="mailto:mehdi.sh20@yahoo.com" class="link">
+          mehdi.sh20@yahoo.com
+        </a>
+      </p>
+    </footer>
+    
+  <script type="module" src="main.js"></script>
+</body>
+</html>
